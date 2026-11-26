@@ -1,0 +1,5 @@
+run_id,world,strategy,heading_source,max_linear,safe_distance,rep,end_reason,reached,success,time_s,wall_s,rtf,path_length_m,straight_line_m,path_efficiency,min_clearance_m,safety_violations,collisions,contact_s,safe_success,final_error_m,estimate_error_m,odom_error_m,lidar_beams,lidar_bias_m,lidar_mae_m,lidar_rmse_m,lidar_p95_m,lidar_miss_rate,mean_compute_ms,max_compute_ms,samples
+house_gap,house,gap,imu,0.18,0.35,0,reached,1,1,51.38,195.5,0.263,8.174,7.616,0.929,0.12,4,0,0.0,1,0.115,0.1961,1.5217,51835,-0.0346,0.0463,0.2728,0.0356,0.0019,3.288,18.485,513
+house_apf,house,apf,imu,0.18,0.35,0,stalled,0,0,141.98,511.2,0.278,13.059,7.616,,0.202,0,0,0.0,0,3.247,3.1665,7.4643,156959,-0.007,0.0181,0.1022,0.0318,0.0009,1.94,16.068,1419
+house_bug2,house,bug2,imu,0.18,0.35,0,timeout,0,0,300.18,966.9,0.31,36.235,7.616,,0.214,0,0,0.0,0,4.199,0.0499,18.5554,246563,0.0003,0.0119,0.0212,0.0329,0.0009,1.854,37.903,3001
+house_gap_goal2,house,gap,imu,0.18,0.35,0,stalled,0,0,175.57,735.0,0.239,16.254,8.732,,0.12,6,0,0.0,0,2.916,1.028,5.7379,210117,-0.0022,0.0137,0.0621,0.0297,0.0008,4.455,27.853,1756

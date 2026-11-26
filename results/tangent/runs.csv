@@ -1,0 +1,9 @@
+run_id,world,strategy,heading_source,max_linear,safe_distance,rep,end_reason,reached,success,time_s,wall_s,rtf,path_length_m,straight_line_m,path_efficiency,min_clearance_m,safety_violations,collisions,contact_s,safe_success,final_error_m,estimate_error_m,odom_error_m,lidar_beams,lidar_bias_m,lidar_mae_m,lidar_rmse_m,lidar_p95_m,lidar_miss_rate,mean_compute_ms,max_compute_ms,samples
+tangent_house,house,tangent,imu,0.18,0.35,0,reached,1,1,52.18,93.8,0.556,8.904,8.732,0.971,0.169,2,0,0.0,1,0.095,0.0605,4.4912,51744,-0.0071,0.0187,0.1255,0.0284,0.0021,0.582,2.799,521
+tangent_open,open,tangent,imu,0.18,0.35,0,reached,1,1,31.68,33.9,0.935,5.499,5.657,0.995,0.893,0,0,0.0,1,0.186,0.0604,5.1138,34250,0.0,0.0099,0.0129,0.0253,0.0,0.604,2.57,316
+tangent_cluttered,cluttered,tangent,imu,0.18,0.35,0,reached,1,1,35.18,37.7,0.934,5.803,5.657,0.953,0.177,2,0,0.0,1,0.157,0.0639,1.9909,51088,0.0008,0.0169,0.1148,0.0251,0.0033,0.618,3.775,351
+tangent_trap,trap,tangent,imu,0.18,0.35,0,reached,1,0,35.48,37.1,0.956,5.015,4.0,,0.153,2,0,0.0,0,0.295,0.2005,4.5213,55696,0.0004,0.0104,0.0402,0.0249,0.0005,0.597,2.624,354
+tangent_bin,house,tangent,imu,0.18,0.35,0,stalled,0,0,363.18,706.8,0.514,32.784,4.04,,0.135,7,1,58.44,0,8.347,7.4466,9.2476,502968,-0.0006,0.0121,0.0437,0.0259,0.0014,0.558,3.718,3631
+tangent3_house,house,tangent,imu,0.18,0.35,0,timeout,0,0,400.18,742.7,0.539,35.396,4.04,,0.13,5,1,54.11,0,8.347,6.4185,19.3315,528195,-0.0014,0.0133,0.0577,0.027,0.0015,0.533,3.42,4001
+tangent3_cluttered,cluttered,tangent,imu,0.18,0.35,0,reached,1,1,32.58,35.0,0.931,5.598,5.657,0.971,0.167,1,0,0.0,1,0.212,0.0802,4.5456,46818,0.0012,0.0163,0.1092,0.0246,0.0033,0.635,3.207,325
+tangent3_trap,trap,tangent,imu,0.18,0.35,0,timeout,0,0,400.18,423.6,0.945,47.084,4.0,,0.181,0,0,0.0,0,3.212,0.4104,1.2239,634301,0.0002,0.0104,0.0533,0.0231,0.0005,0.528,3.516,4001

@@ -1,0 +1,142 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="trap">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+    <scene>
+      <ambient>0.6 0.6 0.6 1</ambient>
+      <background>0.8 0.8 0.8 1</background>
+      <shadows>false</shadows>
+    </scene>
+    <light type="directional" name="sun">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <gui fullscreen="0">
+      <camera name="user_camera">
+        <pose>0 0 9 0 1.5707 0</pose>
+      </camera>
+    </gui>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry>
+          <material><ambient>0.7 0.7 0.7 1</ambient><diffuse>0.7 0.7 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_n">
+      <static>true</static>
+      <pose>0 3.0 0.25 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>6.1 0.1 0.5</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>6.1 0.1 0.5</size></box></geometry>
+          <material><ambient>0.4 0.4 0.5 1</ambient><diffuse>0.4 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_s">
+      <static>true</static>
+      <pose>0 -3.0 0.25 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>6.1 0.1 0.5</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>6.1 0.1 0.5</size></box></geometry>
+          <material><ambient>0.4 0.4 0.5 1</ambient><diffuse>0.4 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_e">
+      <static>true</static>
+      <pose>3.0 0 0.25 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.1 6.1 0.5</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>0.1 6.1 0.5</size></box></geometry>
+          <material><ambient>0.4 0.4 0.5 1</ambient><diffuse>0.4 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_w">
+      <static>true</static>
+      <pose>-3.0 0 0.25 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.1 6.1 0.5</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>0.1 6.1 0.5</size></box></geometry>
+          <material><ambient>0.4 0.4 0.5 1</ambient><diffuse>0.4 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="trap_back">
+      <static>true</static>
+      <pose>0.5 0.0 0.25 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.1 2.1 0.5</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>0.1 2.1 0.5</size></box></geometry>
+          <material><ambient>0.4 0.4 0.5 1</ambient><diffuse>0.4 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="trap_left">
+      <static>true</static>
+      <pose>-0.15 1.0 0.25 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>1.4 0.1 0.5</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>1.4 0.1 0.5</size></box></geometry>
+          <material><ambient>0.4 0.4 0.5 1</ambient><diffuse>0.4 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="trap_right">
+      <static>true</static>
+      <pose>-0.15 -1.0 0.25 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>1.4 0.1 0.5</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>1.4 0.1 0.5</size></box></geometry>
+          <material><ambient>0.4 0.4 0.5 1</ambient><diffuse>0.4 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="start_marker">
+      <static>true</static>
+      <pose>-2.0 0.0 0.6 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry><sphere><radius>0.08</radius></sphere></geometry>
+          <material><ambient>0.2 0.4 0.9 1</ambient><diffuse>0.2 0.4 0.9 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="goal_marker">
+      <static>true</static>
+      <pose>2.0 0.0 0.6 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry><sphere><radius>0.08</radius></sphere></geometry>
+          <material><ambient>0.1 0.8 0.2 1</ambient><diffuse>0.1 0.8 0.2 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

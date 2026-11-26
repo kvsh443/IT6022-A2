@@ -1,0 +1,10 @@
+__pycache__/
+
+/results/test*
+/results/check*
+/results/probe*
+/results/gpu/
+
+/report/*
+
+/Assignment.html

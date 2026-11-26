@@ -1,0 +1,10 @@
+run_id,world,strategy,heading_source,max_linear,safe_distance,rep,end_reason,reached,success,time_s,wall_s,rtf,path_length_m,straight_line_m,path_efficiency,min_clearance_m,safety_violations,collisions,contact_s,safe_success,final_error_m,estimate_error_m,odom_error_m,lidar_beams,lidar_bias_m,lidar_mae_m,lidar_rmse_m,lidar_p95_m,lidar_miss_rate,mean_compute_ms,max_compute_ms,samples
+sim_maze_gap_imu_v0.18_d0.35_r0,maze,gap,imu,0.18,0.35,0,stalled,0,0,105.18,116.1,0.906,10.478,8.602,,0.171,2,0,0.0,0,2.291,0.4519,11.0422,147723,0.0002,0.0103,0.032,0.0234,0.0024,1.646,24.166,1051
+sim_maze_apf_imu_v0.18_d0.35_r0,maze,apf,imu,0.18,0.35,0,stalled,0,0,142.58,155.7,0.916,13.053,8.602,,0.289,0,0,0.0,0,2.555,1.861,9.0382,183090,0.0004,0.0122,0.0449,0.0263,0.0029,0.414,3.098,1425
+sim_maze_bug2_imu_v0.18_d0.35_r0,maze,bug2,imu,0.18,0.35,0,timeout,0,0,600.18,653.1,0.919,70.238,8.602,,0.262,0,0,0.0,0,14.602,0.6946,13.277,841839,0.0002,0.0114,0.0458,0.0255,0.001,0.49,3.271,6001
+sim_maze_tangent_imu_v0.18_d0.35_r0,maze,tangent,imu,0.18,0.35,0,timeout,0,0,600.18,656.4,0.914,69.581,8.602,,0.164,2,0,0.0,0,9.759,0.723,23.898,762745,0.0001,0.0115,0.0355,0.0275,0.0013,0.542,8.494,6001
+tangent5_maze,maze,tangent,imu,0.18,0.35,0,reached,1,1,217.08,239.9,0.905,27.114,8.602,0.326,0.207,0,0,0.0,1,0.231,0.3602,7.064,264312,0.0001,0.0123,0.0475,0.0279,0.0017,0.58,3.485,2170
+tangent5_trap,trap,tangent,imu,0.18,0.35,0,reached,1,1,33.78,36.6,0.924,4.986,4.0,0.792,0.154,2,0,0.0,1,0.218,0.1359,6.237,53375,0.0003,0.0104,0.0415,0.0248,0.0005,0.733,5.988,337
+tangent5_cluttered,cluttered,tangent,imu,0.18,0.35,0,reached,1,1,35.48,38.2,0.928,5.866,5.657,0.95,0.173,3,0,0.0,1,0.093,0.0924,7.1979,51283,0.002,0.0164,0.1094,0.025,0.0038,0.634,6.02,354
+tangent5_house_depth_true,house,tangent,imu,0.18,0.35,0,reached,1,0,509.48,984.8,0.517,54.868,4.04,,0.143,5,6,5.43,0,1.35,1.2194,15.3438,679803,-0.0067,0.0182,0.0772,0.0294,0.0018,0.556,5.302,5094
+tangent5_house_depth_false,house,tangent,imu,0.18,0.35,0,stalled,0,0,379.38,733.1,0.518,33.904,4.04,,0.12,3,3,60.49,0,8.35,7.0135,3.9915,515449,-0.0006,0.0122,0.0448,0.026,0.0014,0.552,3.816,3793

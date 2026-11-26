@@ -1,0 +1,13 @@
+robot at (-8.59, 1.85) nearest node 18
+topological route 18 -> 16 -> 14 -> 12 -> 10 -> 8 -> 6 -> 4 -> 3 -> 2 -> 1
+[INFO] [1793519514.275791126] [goal_navigator]: strategy=gap goal_odom=(0.06,-0.28) waypoints_left=10
+[INFO] [1793519514.472679133] [goal_navigator]: waypoint reached, next (-1.88,0.32)
+[INFO] [1793519530.088649569] [goal_navigator]: waypoint reached, next (-2.15,-0.30)
+[INFO] [1793519534.960781105] [goal_navigator]: waypoint reached, next (-2.82,-1.86)
+[INFO] [1793519547.475567008] [goal_navigator]: waypoint reached, next (-3.16,-2.65)
+[INFO] [1793519553.855494190] [goal_navigator]: waypoint reached, next (-4.14,-4.91)
+[INFO] [1793519572.137765666] [goal_navigator]: waypoint reached, next (-4.57,-5.92)
+[INFO] [1793519580.131077947] [goal_navigator]: waypoint reached, next (-5.10,-7.15)
+[INFO] [1793519590.297111216] [goal_navigator]: waypoint reached, next (-2.27,-8.37)
+[INFO] [1793519613.839973328] [goal_navigator]: waypoint reached, next (-0.68,-9.06)
+[INFO] [1793519626.763520475] [goal_navigator]: waypoint reached, next (0.52,-9.58)
